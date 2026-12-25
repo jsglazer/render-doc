@@ -3,8 +3,6 @@
 // require would still run during Obsidian's plugin load).
 // Copied from virtual-outliner's src/export/node.ts.
 
-/* eslint-disable @typescript-eslint/no-require-imports -- desktop-only export needs fs/child_process, loaded lazily */
-
 export interface NodeModules {
 	fs: typeof import('fs');
 	path: typeof import('path');

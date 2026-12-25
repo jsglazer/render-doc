@@ -73,8 +73,6 @@ export function zoteroManagerApi(app: App): ZoteroManagerApiLike | null {
 
 /* ------------------------------------------------------------------------- electron -- */
 
-/* eslint-disable @typescript-eslint/no-require-imports -- Electron is only reachable through require at runtime */
-
 interface ElectronDialog {
 	showOpenDialog(options: {
 		title: string;
